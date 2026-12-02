@@ -1,0 +1,72 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eaf0f6;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    background-color: white;
+    max-width: 500px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px #ccc;
+}
+
+h1 {
+    text-align: center;
+    color: #e4c3ee;
+}
+
+p {
+    text-align: center;
+    color: #666;
+}
+
+.saldo {
+    background-color: #d8f3dc;
+    padding: 15px;
+    text-align: center;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+.saldo h3 {
+    color: #56385c;
+    font-size: 28px;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #e7ade4;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #e6e2e5;
+}
+
+.historico {
+    margin-top: 25px;
+}
+
+li {
+    padding: 10px;
+    margin: 8px 0;
+    background-color: #f1f1f1;
+    border-radius: 5px;
+}
